@@ -1,7 +1,7 @@
 {
   "qq_number": "1731527388",
   "group_number": "1107123004",
-  "updated_at": "2026-11-27T08:42:53+00:00",
+  "updated_at": "2026-12-02T02:19:01+00:00",
   "skins": [
     {
       "name": "晚睡的烘焙面包",
@@ -244,6 +244,13 @@
       "thumb": "黑色天使盲打.bds_py_26_light_thumb.png",
       "full": "黑色天使盲打.bds_py_26_light_thumb.png",
       "file_id": "cf47a437eabc6feecfb6056d5d4bc98c"
+    },
+    {
+      "name": "Renaの草莓啵啵",
+      "file": "草莓啵啵.bds",
+      "thumb": "草莓啵啵.bds_py_26_light_thumb.png",
+      "full": "草莓啵啵.bds_py_26_light_thumb.png",
+      "file_id": "5cfb5c01d600d6537da3c74988f53790"
     }
   ]
 }
