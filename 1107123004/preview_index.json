@@ -1,7 +1,7 @@
 {
   "qq_number": "1731527388",
   "group_number": "1107123004",
-  "updated_at": "2026-12-07T03:52:02+00:00",
+  "updated_at": "2026-12-07T03:52:31+00:00",
   "skins": [
     {
       "name": "晚睡的烘焙面包",
@@ -268,17 +268,17 @@
     },
     {
       "name": "Renaの黑白羁绊",
-      "file": "黑白羁绊脆脆音.bds",
-      "thumb": "黑白羁绊脆脆音.bds_py_26_light_thumb.png",
-      "full": "黑白羁绊脆脆音.bds_py_26_light_thumb.png",
-      "file_id": "b888eb6c70e70a84748a33e292eadc75"
-    },
-    {
-      "name": "Renaの黑白羁绊",
       "file": "黑白羁绊闷闷音.bds",
       "thumb": "黑白羁绊闷闷音.bds_py_26_light_thumb.png",
       "full": "黑白羁绊闷闷音.bds_py_26_light_thumb.png",
       "file_id": "74ef514816678af2fd135d940887c46d"
+    },
+    {
+      "name": "Renaの黑白羁绊",
+      "file": "黑白羁绊脆脆音.bds",
+      "thumb": "黑白羁绊脆脆音.bds_py_26_light_thumb.png",
+      "full": "黑白羁绊脆脆音.bds_py_26_light_thumb.png",
+      "file_id": "b888eb6c70e70a84748a33e292eadc75"
     }
   ]
 }
