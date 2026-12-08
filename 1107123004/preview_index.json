@@ -1,7 +1,7 @@
 {
   "qq_number": "1731527388",
   "group_number": "1107123004",
-  "updated_at": "2026-12-08T09:49:07+00:00",
+  "updated_at": "2026-12-08T10:47:22+00:00",
   "skins": [
     {
       "name": "晚睡的烘焙面包",
@@ -335,6 +335,13 @@
       "thumb": "冬雪闷脆.bdi_py_26_light_thumb.png",
       "full": "冬雪闷脆.bdi_py_26_light_thumb.png",
       "file_id": "2902883af681c1b8794b434a995b6709"
+    },
+    {
+      "name": "晚睡的露营",
+      "file": "露营脆脆音安卓.bds",
+      "thumb": "露营脆脆音安卓.bds_py_26_light_thumb.png",
+      "full": "露营脆脆音安卓.bds_py_26_light_thumb.png",
+      "file_id": "a27f0446338550df76c357b1461eabc3"
     }
   ]
 }
