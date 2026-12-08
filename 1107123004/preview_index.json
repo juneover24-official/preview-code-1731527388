@@ -1,7 +1,7 @@
 {
   "qq_number": "1731527388",
   "group_number": "1107123004",
-  "updated_at": "2026-12-08T09:04:06+00:00",
+  "updated_at": "2026-12-08T09:05:34+00:00",
   "skins": [
     {
       "name": "晚睡的烘焙面包",
@@ -307,6 +307,13 @@
       "thumb": "Renaの海盐气泡脆脆音.bds_py_26_light_thumb.png",
       "full": "Renaの海盐气泡脆脆音.bds_py_26_light_thumb.png",
       "file_id": "b1f3f41ca4ad5cbab8fac2e4b911c1b0"
+    },
+    {
+      "name": "Renaの草莓啵啵",
+      "file": "草莓啵啵.bdi",
+      "thumb": "草莓啵啵.bdi_py_26_light_thumb.png",
+      "full": "草莓啵啵.bdi_py_26_light_thumb.png",
+      "file_id": "24fb05a987cc3d31e2da1eb686915045"
     }
   ]
 }
