@@ -1,7 +1,7 @@
 {
   "qq_number": "1731527388",
   "group_number": "1107123004",
-  "updated_at": "2026-12-08T10:47:37+00:00",
+  "updated_at": "2026-12-10T03:19:08+00:00",
   "skins": [
     {
       "name": "晚睡的烘焙面包",
@@ -342,6 +342,13 @@
       "thumb": "露营脆脆音安卓.bds_py_26_light_thumb.png",
       "full": "露营脆脆音安卓.bds_py_26_light_thumb.png",
       "file_id": "a27f0446338550df76c357b1461eabc3"
+    },
+    {
+      "name": "Renaの樱花猫语",
+      "file": "樱花猫语闷闷音.bds",
+      "thumb": "樱花猫语闷闷音.bds_py_26_light_thumb.png",
+      "full": "樱花猫语闷闷音.bds_py_26_light_thumb.png",
+      "file_id": "95705d801f7c4db9535b49495c9fcc3c"
     }
   ]
 }
